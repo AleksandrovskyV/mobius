@@ -1,5 +1,5 @@
 
-MobiusCollection / [download](https://github.com/AleksandrovskyV/mobius/releases/download/v0/MobiusPlugin.zip)
+MobiusCollection / [download](https://github.com/AleksandrovskyV/mobius/releases/download/v0/MobiusPlugin.zip) / [pipeline](https://aleksandrovskyv.github.io/mobius/pipeline)
 
 Библитека Blueprint нод, созданная в рамках изучения Unreal Engine при помощи Google AI Search.  
 С фокусом на экспорт данных геометрии из SideFX Houdini ( без использования Houdini Engine ),  
