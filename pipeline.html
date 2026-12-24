@@ -208,25 +208,34 @@ uv развёртку через Wrangle Over Detail, выдал мне рабо
 Чувствуешь спойлер?</p>
 <details><summary>[ Пришлось всё переписывать... ]</summary><br>
 <p>Ведь нужно было на компонентах...</p>
-<table><tbody><tr>
-<td>
-<strong>
-UObject<br>  
-- AActor<br>
--- UActorComponent<br>
---- USceneComponent<br>
----- UStaticMeshComponent<br>
------ UStaticMesh</strong>
-</td>
-<td>
-: Базовый класс движка<br>
-: Наслед. UObject - Игровая сущность уровня<br>
-: Наслед. UObject - Внешний модуль логики AActor`ов<br>
-: Null Object на уровне, c Tranform<br>
-: Экземпляр "модели" на уровне, c Tranform<br>
-: Импортируемая "модель" в редактор<br>
-</td>
-</tr></tbody></table>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>UObject</strong></td>
+      <td>базовый класс движка</td>
+    </tr>
+    <tr>
+      <td><strong>- AActor</strong></td>
+      <td>наслед. UObject - Игровая сущность уровня</td>
+    </tr>
+    <tr>
+      <td><strong>-- UActorComponent</strong></td>
+      <td>наслед. UObject - Внешний модуль логики AActor`ов</td>
+    </tr>
+    <tr>
+      <td><strong>--- USceneComponent</strong></td>
+      <td>null object на уровне, c Transform</td>
+    </tr>
+    <tr>
+      <td><strong>---- UStaticMeshComponent</strong></td>
+      <td>экземпляр "модели" на уровне, c Transform</td>
+    </tr>
+    <tr>
+      <td><strong>----- UStaticMesh</strong></td>
+      <td>импортируемая "модель" в редактор</td>
+    </tr>
+  </tbody>
+</table>
 </details><br>
 <br>
 <p>Решив часть проблем, мы упёрлись в новые:</p>
